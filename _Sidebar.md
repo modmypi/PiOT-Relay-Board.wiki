@@ -1,5 +1,6 @@
 [[Installation|Installation]]  
-[[Testing|Testing]]  
+[[Basics|Basics]]  
 [[Setup|Setup]]  
+[[Testing|Testing]]  
 [[Delayed Start|Delayed Start]]  
 [[Handshake|Handshake]]  
