@@ -4,7 +4,7 @@ Solder the pin header to the underside of the of the board
 
 image of RPi zero with header fitted to bottom
 
-then using the mounting kit, plug the RPi Zero directly into the board
+then plug the RPi Zero directly into the board (no need for mounting kit, its nice a secure just from the header)
 
 image of RPi zero plugged into relay board
 
