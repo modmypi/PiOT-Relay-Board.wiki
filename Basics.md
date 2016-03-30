@@ -24,8 +24,8 @@ If either delayed start or handshake modes are enabled the display with show two
 
 If the relay board is active, but no relays are on the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
 
-Example:\n
-Relays 1,2,4 - ON\n
-Relay 3 - OFF
+Example:
+
+Relays 1,2,4 - ON<br />Relay 3 - OFF
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-active-relays.jpg)
