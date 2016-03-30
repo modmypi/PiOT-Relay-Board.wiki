@@ -8,10 +8,10 @@ You can change these defaults using the menu, as outlined below.
 
 To access the menu, press and hold the two outer buttons simultaneously
 
-image of two buttons to press
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-enter-menu.jpg)
 
 This will enter the menu, which will first display
 
-image of first display
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-1.jpg)
 
 ....
