@@ -4,7 +4,7 @@ https://github.com/modmypi/PiOT-Relay-Board/wiki/Installation
 
 If you need to put a Pi above the Relay Board, for example when it's being mounted in our IP65 rated enclosure, a little ribbon cable origami is required!
 
-**Care should be taken when folding ribbon cables, and creases should be made gently.** Use only enough force to help the cable maintain its shape.
+**Care should be taken when folding ribbon cables, and creases should be made gently.** **Use only enough force to help the cable maintain its shape.**
 
 Take your ribbon cable and lay it flat in front of you. The female points of the header should be facing down:
 
