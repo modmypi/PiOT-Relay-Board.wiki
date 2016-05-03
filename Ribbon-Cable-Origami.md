@@ -26,7 +26,7 @@ Once again, push lightly on the edge to crease the ribbon cable into position. T
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-5.JPG)
 
-Finally, take that same header and fold at a 45 degree angle along the red line depicted below:
+Finally, take that same header and fold at a 45 degree angle along the red line depicted below, so that it's facing up once again:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-25.JPG)
 
