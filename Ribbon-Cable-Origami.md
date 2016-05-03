@@ -26,7 +26,7 @@ Once again, push lightly on the edge to crease the ribbon cable into position. T
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-5.JPG)
 
-Finally, take the face up header, and fold at a 45 degree angle along the red line depicted below:
+Finally, take that same header and fold at a 45 degree angle along the red line depicted below:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-25.JPG)
 
@@ -34,4 +34,20 @@ Push carefully to add your final crease!
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-7.JPG)
 
+Your origami ribbon cable is now ready to be inserted into your case!
 
+Take the relay board, and face it towards you:
+
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-8.JPG)
+
+Plug in the ribbon cable 
+
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-9.JPG)
+
+Add the Pi mounting layer, feeding the ribbon cable through the gap:
+
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-10.JPG)
+
+Plug your ribbon cable into your Pi:
+
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-10.JPG)
