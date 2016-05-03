@@ -12,6 +12,8 @@ Take your ribbon cable and lay it flat in front of you. The female points of the
 
 Take the left hand header and carefully fold this towards you at a 90 degree angle. You should leave around 2.5cm between the right hand header and the line of the fold. The green squares on the pad are 1cm square.
 
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-22.JPG)
+
 Once complete, **gently** press on the fold to add a crease. 
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-3.JPG)
@@ -25,6 +27,5 @@ Once again, push lightly on the edge to crease the ribbon cable into position. T
 Finally, 
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-7.JPG)
-
 
 
