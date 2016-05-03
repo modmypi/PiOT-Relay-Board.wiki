@@ -51,3 +51,5 @@ Add the Pi mounting layer, feeding the ribbon cable through the gap:
 Plug your ribbon cable into your Pi:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-11.JPG)
+
+Neat, tidy and waterproof!
