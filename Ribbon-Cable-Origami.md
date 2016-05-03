@@ -20,6 +20,8 @@ Once complete, **gently** press on the fold to add a crease.
 
 Take the header that's now female up, and fold this back over itself, in line with the horizontal edge of the right hand header.
 
+![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-23.JPG)
+
 Once again, push lightly on the edge to crease the ribbon cable into position. The header should now be facing down.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/ribbon/ribbon-cable-origami-5.JPG)
