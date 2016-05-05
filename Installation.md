@@ -1,4 +1,4 @@
-RPi Zero
+**RPi Zero**
 
 Solder the pin header to the underside of the of the board
 
@@ -9,7 +9,7 @@ then plug the RPi Zero directly into the board (no need for mounting kit, its ni
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-relay.jpg)
 
 
-RPi 2 / 3
+**RPi 2 / 3**
 
 There are two ways to connect your B+/2/3 to the relay, either by using the supplied IDC cable, or by mounting the board on top of the Pi. Use the later if you wish to stack multiple relay boards.
 
@@ -27,6 +27,6 @@ Using an extended 40 pin header, connect the relay board to the Pi. Make sure pi
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/pi3-top-mount.jpg)
 
-PiOT Node
+**PiOT Node**
 
 Coming soon....
