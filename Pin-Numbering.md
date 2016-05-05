@@ -5,12 +5,12 @@ There are several ways to number the pins of the GPIO header on the RPi. (see ht
 
 By changing this menu to GPIO
 
-http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-gp.jpg
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-gp.jpg)
 
 you can assign the GPIO number to the relay directly, without having to work out which header pin it is. 
 
 Alternatively you can set this to pin numbering
 
-http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-pn.jpg
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-pn.jpg)
 
 to assign the relay from the pin number of the header.
