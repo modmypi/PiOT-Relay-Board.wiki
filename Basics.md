@@ -18,6 +18,8 @@ To change the assigned GPIO or pin, continue pressing the button until the corre
 
 If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished or the handshake has been received.
 
+See [[Start Up Mode|Start Up Mode]] for more information.
+
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
 
 ## Enabled
