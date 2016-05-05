@@ -1,4 +1,3 @@
-# Start up mode
 
 This allows you to change the behaviour of the PiOT relay board when power is first applied.
 
