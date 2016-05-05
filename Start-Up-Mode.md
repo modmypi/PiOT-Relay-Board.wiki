@@ -1,32 +1,33 @@
 # Start up mode
 
-## None
+This allows you to change the behaviour of the PiOT relay board when power is first applied.
 
 picture of board with St displayed
 
-This allows you to change the behaviour of the PiOT relay board when power is first applied. If you select NA
+### None
+
+To select no start up action, choose NA from the menu
 
 picture of board with NA displayed
 
 the board is active from the moment power is applied.
 
-**!WARNING!** by default the RPi boards do not set all the pins to GPIO and therefore can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
+**WARNING** by default the RPi boards do not set all the pins to GPIO and can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
 
-## Delayed start
+### Delayed start
 
 picture of board with dL displayed
 
 This deactivates all relays (and ignores the GPIO pins from RPi) for a set time period. The default time is 30 seconds (this can be changed see further down), which is usually long for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The PiOT relay will not know if the RPi has been soft rebooted and the same warnings of above apply.
 
-## Handshake
+### Handshake
 
-To take full control over the relay board activation, your can set it to handshake mode. This requires one GPIO to send a specific pulse train to the attached relay boards.
+This is the most complicated but also allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. Only one GPIO turns on and off all attached PiOT relays boards, as the signal is shared between them. On boot your user space program can send the signal to notify the boards that should now accept the GPIO pins, and on shutdown your program can signal to the boards to turn off all the relays and ignore the GPIO.
+
+The signal is four 50mS pulses sent on Pin 3 (GPIO 2) of the RPi. When in this mode pin 3 (GPIO 2) is reserved for this purpose and can not be assigned to a relay). It is recommended that the board is power cycled when selecting this mode.
 
 image of pulse train with timing
 
 Doing this you can make sure that the relay board is only active when you want it to be.
 
-Example python code is available in this repository
-picture of board with HS selected
-
-This is the most complicated but also allows ultimate control over the activation of the relays.
+Examples of how to do this in code can be found in the Python code in this repository. For more information on this code see [[Example Python]]
