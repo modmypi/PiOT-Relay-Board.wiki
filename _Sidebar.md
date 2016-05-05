@@ -1,6 +1,7 @@
 [[Installation|Installation]]  
 [[Basics|Basics]]  
 [[Setup|Setup]]  
+[[Pin Numbering|Pin Numbering]]  
 [[Testing|Testing]]  
 [[Delayed Start|Delayed Start]]  
 [[Handshake|Handshake]]  
