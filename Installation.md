@@ -1,5 +1,3 @@
-# Installation
-
 ## RPi Zero
 
 Solder the pin header to the underside of the of the board
