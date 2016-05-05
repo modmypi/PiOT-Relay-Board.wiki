@@ -9,3 +9,12 @@ The application example relies on the Tkinter library, instructions for installa
 
 ### Use
 
+Simply clone the repository.
+
+```bash
+> git clone https://github.com/modmypi/PiOT-Relay-Board.git
+'''
+
+Then run the script from the command line.
+
+> 
