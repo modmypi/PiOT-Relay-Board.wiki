@@ -16,7 +16,7 @@ This will enter the menu, which will first display
 
 The set up menu has three options, which can be accessed by pressing the right button. To change the menu option press either of the middle two buttons.
 
-picture of board with one of the middle buttons being pressed
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-option-change.jpg)
 
 Using this system to navigate the menu you can access the options for
 
