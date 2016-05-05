@@ -1,4 +1,3 @@
-# Pin Numbering
 
 There are several ways to number the pins of the GPIO header on the RPi. (see http://pi4j.com/pins/model-b-plus.html for more information). To change how the numbers appear on the PiOT relay board you need to access the IO menu. When you are assigning the relay, the numbering system will be displayed first (see [[Basics]]).
 
