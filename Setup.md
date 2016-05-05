@@ -21,9 +21,9 @@ picture of board with one of the middle buttons being pressed
 
 Using this system to navigate the menu you can access the options for
 
-Pin number [[Pin Numbering]]  
-Start up mode [[Start up mode]]  
-Start up delay [[Start up delay]]  
+[[Pin Numbering]]  
+[[Start Up Mode]]  
+[[Start Up Delay]]  
 #### Start up mode
 
 Press the right button again to access the start up menu
