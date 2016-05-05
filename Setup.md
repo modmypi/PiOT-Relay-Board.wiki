@@ -19,6 +19,12 @@ The set up menu has three options, which can be accessed by pressing the right b
 
 picture of board with one of the middle buttons being pressed
 
+Using this system to navigate the menu you can access the options for
+
+Pin number [[Pin Numbering]]
+Start up mode [[Start up mode]]
+Start up delay [[Start up delay]]
+
 #### Pin Numbering
 
 Press the right button once to enter IO menu, this allows you to change how the pin numbers are shown.
