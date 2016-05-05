@@ -4,7 +4,7 @@ Solder the pin header to the underside of the of the board
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-header.jpg)
 
-then plug the RPi Zero directly into the board (no need for mounting kit, its nice a secure just from the header)
+then plug the RPi Zero directly into the board (no need for mounting kit, its nice and secure just from the header)
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-relay.jpg)
 
