@@ -1,13 +1,13 @@
 
 This allows you to change the behaviour of the PiOT relay board when power is first applied.
 
-picture of board with St displayed
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
 
 ### None
 
 To select no start up action, choose NA from the menu
 
-picture of board with NA displayed
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-na.jpg)
 
 the board is active from the moment power is applied.
 
@@ -17,7 +17,7 @@ the board is active from the moment power is applied.
 
 To select delayed start, choose dl from the menu.
 
-picture of board with dL displayed
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-dl.jpg)
 
 This deactivates all relays (and ignores the GPIO pins from RPi) for a set time period. The default time is 30 seconds (this can be changed see further down), which is usually long for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The PiOT relay will not know if the RPi has been soft rebooted and the same warnings of above apply.
 
@@ -25,7 +25,7 @@ This deactivates all relays (and ignores the GPIO pins from RPi) for a set time 
 
 To select handshake mode, select HS from the menu
 
-picture of board with HS displayed
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-hs.jpg)
 
 This is the most complicated but also allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. Only one GPIO turns on and off all attached PiOT relays boards, as the signal is shared between them. On boot your user space program can send the signal to notify the boards that should now accept the GPIO pins, and on shutdown your program can signal to the boards to turn off all the relays and ignore the GPIO.
 
