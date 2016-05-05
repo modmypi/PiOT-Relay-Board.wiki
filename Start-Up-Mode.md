@@ -20,6 +20,13 @@ This deactivates all relays (and ignores the GPIO pins from RPi) for a set time 
 
 ## Handshake
 
+To take full control over the relay board activation, your can set it to handshake mode. This requires one GPIO to send a specific pulse train to the attached relay boards.
+
+image of pulse train with timing
+
+Doing this you can make sure that the relay board is only active when you want it to be.
+
+Example python code is available in this repository
 picture of board with HS selected
 
 This is the most complicated but also allows ultimate control over the activation of the relays.
