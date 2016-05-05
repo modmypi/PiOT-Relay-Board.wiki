@@ -4,7 +4,7 @@ The board will arrive with the numbering set to GPIO numbering and a start up de
 
 You can change these defaults using the menu, as outlined below.
 
-### Accessing the Menu
+### Using The Menu
 
 To access the menu, press and hold the two outer buttons simultaneously
 
@@ -15,7 +15,7 @@ This will enter the menu, which will first display
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-1.jpg)
 
 
-The set up menu has three options, which can be accessed by pressing the right button. To change the menu press either of the middle two buttons.
+The set up menu has three options, which can be accessed by pressing the right button. To change the menu option press either of the middle two buttons.
 
 picture of board with one of the middle buttons being pressed
 
