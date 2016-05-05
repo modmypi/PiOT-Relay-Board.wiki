@@ -13,8 +13,10 @@ Simply clone the repository.
 
 ```bash
 > git clone https://github.com/modmypi/PiOT-Relay-Board.git
-'''
+```
 
 Then run the script from the command line.
 
-> 
+```bash
+> ./piot5.py
+```
