@@ -1,4 +1,3 @@
-# Start Up Delay
 
 The third menu is the start up delay.
 
