@@ -32,7 +32,7 @@ This is the most complicated but also allows ultimate control over the activatio
 
 The signal is four 50mS pulses sent on Pin 3 (GPIO 2) of the RPi. When in this mode pin 3 (GPIO 2) is reserved for this purpose and can not be assigned to a relay). It is recommended that the board is power cycled when selecting this mode.
 
-image of pulse train with timing
+[[images/pulse_train.png]]
 
 Doing this you can make sure that the relay board is only active when you want it to be.
 
