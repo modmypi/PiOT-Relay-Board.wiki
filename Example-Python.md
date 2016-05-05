@@ -21,3 +21,5 @@ Then run the script from the command line.
 ```bash
 ./piot5.py
 ```
+
+The Connect / Disconnect button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. To toggle the output, press the associated button, or use the toggle all to turn them all on or off.
