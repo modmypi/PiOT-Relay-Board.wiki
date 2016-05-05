@@ -1,4 +1,3 @@
-# Basics
 
 ## Assign GPIO to Relay
 
