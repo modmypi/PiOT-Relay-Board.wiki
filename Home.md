@@ -1,4 +1,4 @@
-The PiOT Relay Board
+# The PiOT Relay Board
 
 No fiddly wiring, just plug the IDC cable straight into the GPIO header of the RPi and select which pin fires the relay using the buttons. You can even choose GPIO or pin header numbering.
 
