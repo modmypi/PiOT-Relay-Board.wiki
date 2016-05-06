@@ -22,4 +22,6 @@ Then run the script from the command line.
 ./piot5.py
 ```
 
-The Connect / Disconnect button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board (see [[Start Up Mode]] for more information). To toggle the output, press the associated button, or use the toggle all to turn them all on or off.
+The Connect / Disconnect button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. This only has an effect if the PiOT relay board is set to handshake start up mode (see [[Start Up Mode]] for more information).
+
+To toggle the output, press the button representing the header pin, or use the toggle all to turn them all on or off. The relay must be assigned to this pin or GPIO number for the relay to trigger (see [[Pin Numbering]] for how to assign relays to pin numbers).
