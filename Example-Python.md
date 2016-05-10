@@ -1,7 +1,7 @@
 
 Included in this repository is a complete example application to drive the relay board, including handshake enable / disable and driving on / off all the relays. This code may be freely adapted for your own application.
 
-[[images/piot1.jpg]]    [[images/piot2.jpg]]
+[[images/piot3.png]]
 
 ### Dependencies
 
