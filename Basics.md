@@ -1,10 +1,14 @@
 # Basics
 
-The PiOT relay board enables direct switching of a relay through switching a GPIO pin on or off. To do this we need to assign a GPIO pin to a relay!
+The PiOT relay board enables direct switching of a relay by toggling a GPIO pin on or off. Multiple relays can be assigned to a single pin, or each relay can be assigned to a different GPIO pin. Basic operation involves assigning a GPIO pin to a relay!
 
 One of the key benefits of the PiOT Relay Board is the ability to reorder and re-assign which GPIO fires which relay without any re-wiring. The PiOT Relay Board also has the ability to swap between GPIO numbering (gP) or pin numbering (Pn), depending on your personal preference. To edit this, please see the section on:
 
-[[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]]  
+[[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]] 
+
+## Layout
+
+The relay board is relatively simple. 
 
 ## Assign GPIO to Relay
 
