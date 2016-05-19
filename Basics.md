@@ -16,13 +16,15 @@ The relay board is relatively simple. Configuration is completed using the "Pin 
 
 First step is to plug in your relay board (with the power off) and then switch on your Pi!
 
+**We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching.**
+
 The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished, or the handshake has been received.
 
 See [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]] for more information.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
 
-By default the board is set to delayed start.
+By default the board is set to a 30 second delayed start before it activates any relays.
 
 ## Assign GPIO to Relay
 
