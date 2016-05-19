@@ -7,18 +7,18 @@ There are a couple of ways to number the pins of the GPIO header on the RPi, and
 
 See [here](http://pi4j.com/pins/model-b-plus.html) for more information.
 
-To change how the numbers appear on the PiOT relay board you need to access the IO menu.
+To change how the numbers appear on the PiOT relay board you need to access the IO menu. To access the menu, follow the [[Menu - Access|Menu - Access]] guide.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io.jpg)
 
-By changing this menu to GPIO
+For example we can change this to GPIO (gP) mode as shown below:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-gp.jpg)
 
-you can assign the GPIO number to the relay directly, without having to work out which header pin it is. 
+In this mode you can assign the GPIO number to the relay directly, without having to work out which header pin it is. 
 
-Alternatively you can set this to pin numbering
+Alternatively you can set this to pin numbering:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-pn.jpg)
 
-to assign the relay from the pin number of the header.
+To assign the relay from the pin number of the header.
