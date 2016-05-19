@@ -34,12 +34,14 @@ To select handshake mode, select H5 from the menu
 
 Handshake mode allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. If you have multiple boards please note that only one GPIO turns on/off all attached PiOT relays boards, as the signal is shared between them. 
 
-On boot your user space program can send the signal to notify the boards that should now accept the GPIO pins, and on shutdown your program can signal to the boards to turn off all the relays and ignore the GPIO.
+To use handshake mode we use a boot program to send a signal that notifies the PiOT Relay Board that it can now accept the GPIO pin setting for the relays. On shutdown this program can signal to the boards to turn off all the relays and ignore the GPIO.
 
-The signal is four 50mS pulses sent on Pin 3 (GPIO 2) of the RPi. When in this mode pin 3 (GPIO 2) is reserved for this purpose and can not be assigned to a relay. It is recommended that the board is power cycled when selecting this mode.
+The signal is four 50mS pulses sent on Pin 3 (GPIO 2) of the RPi. When in this mode, pin 3 (GPIO 2) is reserved for this purpose and can not be assigned to a relay. It is recommended that the board is power cycled after selecting this mode.
 
 [[images/pulse_train.png]]
 
 By doing this you can make sure that the relay board is only active when you want it to be.
 
-Examples of how to do this in code can be found in the Python code in this repository. For more information on see [[Example Python]]
+Examples of how to do this in code can be found in the Python code in this repository. 
+
+For more information on see [[Example Python]]
