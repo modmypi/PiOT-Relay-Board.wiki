@@ -1,3 +1,6 @@
+# Basics
+
+The PiOT relay board enables direct switching of a relay through switching a GPIO pin on or off. To do this we need to assign our relay and test function.
 
 ## Assign GPIO to Relay
 
