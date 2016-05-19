@@ -4,7 +4,7 @@ The PiOT relay board enables direct switching of a relay by toggling a GPIO pin 
 
 One of the key benefits of the PiOT Relay Board is the ability to reorder and re-assign which GPIO fires which relay without any re-wiring. The PiOT Relay Board also has the ability to swap between GPIO numbering (gP) or pin numbering (Pn), depending on your personal preference. To edit this, please see the section on:
 
-[[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]] 
+[[Menu - IO - Pin Numbering|Menu - Io - Pin Numbering]] 
 
 ## Layout
 
