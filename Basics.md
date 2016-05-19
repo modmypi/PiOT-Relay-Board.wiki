@@ -35,7 +35,7 @@ See [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]] for more information
 
 By default the board is set to a 30 second delayed start before it activates any relays. The start delayed can be configured via the menu from 1 - 99 seconds.
 
-See [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more information.
+See [[Menu - dL - Start Up Delay|Menu - dL - Start Up Delay]] for more information.
 
 ## Assign GPIO to Relay (Pin Select)
 
