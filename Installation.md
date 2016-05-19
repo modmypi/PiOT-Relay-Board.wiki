@@ -5,15 +5,15 @@ There are a number of ways to interface your Raspberry Pi with the PiOT Relay bo
 * 4 x M2.5 Bolts
 * 4 x M2.5 Nuts
 
-**Always ensure that your Raspberry Pi is turned off before adding or removing breakout boards**
+**Ensure that your Raspberry Pi is turned off before adding or removing breakout boards**
 
 ## RPi 2 / 3
 
-There are two ways to connect your B+/2/3 to the relay, either by using an IDC ribbon cable (not included), or by mounting the board on top of the Pi. Use the later if you wish to stack multiple relay boards.
+There are two ways to connect your B+/2/3 to the relay. You can either mount the PiOT Relay Board directly on top of the Pi using the supplied header and hardware , or by by using an IDC ribbon cable (not included). Ribbon cables can be purchase separately in a variety of colours from the [ModMyPi webstore here](http://www.modmypi.com/raspberry-pi/gpio-and-breadboarding/40-pin-ribbon-cables).
 
 ### Stacking on Top
 
-Using an extended 40 pin header, connect the relay board to the Pi. Make sure pin 1 of the relay matches up with pin 1 of the RPi.
+Using the extra tall 40 pin header, plug the relay board to the Pi. Make sure pin 1 of the relay matches up with pin 1 of the RPi.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/pi3-top-mount.jpg)
 
