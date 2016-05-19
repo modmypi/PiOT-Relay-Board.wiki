@@ -4,7 +4,7 @@ The PiOT Relay Board has multiple start up modes which allow you to change the b
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
 
-### None
+### None (NA)
 
 To select no start up action, choose NA from the menu
 
@@ -12,15 +12,19 @@ To select no start up action, choose NA from the menu
 
 In this state the board is active from the moment power is applied.
 
-**WARNING** by default Raspberry Pi does not set all the pins off, which can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
+**WARNING** By default Raspberry Pi does not set all the pins off, which can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
 
-### Delayed start
+### Delayed Start (dL)
 
 To select delayed start, choose dl from the menu.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-dl.jpg)
 
-This deactivates all relays (and ignores the GPIO pins from RPi) for a set time period. The default time is 30 seconds (this can be changed see [[Start Up Delay]]), which is usually long enough for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The PiOT relay will not know if the RPi has been soft rebooted and the same warnings of above apply.
+This deactivates all relays (and ignores the GPIO pins from RPi) for a set time period. The default time is 30 seconds, which is usually long enough for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The start up time can be changed:
+
+[[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] 
+
+**WARNING** The PiOT relay will not know if the RPi has been soft rebooted. If this occurs the same warnings of above apply.
 
 ### Handshake
 
