@@ -1,4 +1,5 @@
 [[Installation|Installation]]  
+[[An Introduction to Relays|An Introduction to Relays]]  
 [[Basics|Basics]]  
 [[Setup|Setup]]  
 [[IO - Pin Numbering|Pin Numbering]]  
