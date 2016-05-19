@@ -40,7 +40,7 @@ See [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more informati
 
 To assign a GPIO pin to a relay, enter Pin Select Mode. To do this simply press the pin select button next to relay you wish to bind to a GPIO pin.
 
-On the first press it will show the numbering scheme (either GP for GPIO numbering or Pn for pin numbering):
+On the first press it will show the numbering scheme (GPIO numbering (gP) or pin numbering (Pn):
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-numbering.jpg)
 
