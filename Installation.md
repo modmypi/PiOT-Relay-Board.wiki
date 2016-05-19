@@ -42,3 +42,7 @@ Solder a [40 Pin Header](http://www.modmypi.com/electronics/headers/zero-male-he
 Then plug the RPi Zero directly into the board. You can use the mounting stand-off's to secure it if you wish.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-relay.jpg)
+
+Once installed, we're ready to look at the basic control operation:
+
+[[Basics|Basics]]
