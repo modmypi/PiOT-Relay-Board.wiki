@@ -8,7 +8,7 @@ One of the key benefits of the PiOT Relay Board is the ability to reorder and re
 
 ## Layout
 
-The relay board is relatively simple. Configuration is completed using the "Pin Select Buttons", and configuration information is displayed on the "Display Screen".
+The relay board is relatively simple. Configuration is completed using the "Pin Select Buttons", and configuration information is displayed on the "Display Screen". These buttons, and your Raspberry Pi, are all you require to start using the PiOT Relay Board.
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-pin-select.jpg)
 
@@ -16,15 +16,13 @@ The relay board is relatively simple. Configuration is completed using the "Pin 
 
 First step is to plug in your relay board (with the power off) and then switch on your Pi!
 
-The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. By default the board is set to delayed start. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished or the handshake has been received.
+The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished, or the handshake has been received.
 
 See [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]] for more information.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
 
-## Enabled
-
-If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
+By default the board is set to delayed start.
 
 ## Assign GPIO to Relay
 
@@ -45,3 +43,7 @@ Example:
 Relays 1,2,4 - ON<br />Relay 3 - OFF
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-active-relays.jpg)
+
+## Enabled
+
+If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
