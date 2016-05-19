@@ -1,4 +1,4 @@
-[[Home|Home]] 
+[[Home|Home]]  
 [[An Introduction to Relays|An Introduction to Relays]]  
 [[Installation|Installation]]  
 [[Basics|Basics]]  
