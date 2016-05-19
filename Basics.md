@@ -8,11 +8,25 @@ One of the key benefits of the PiOT Relay Board is the ability to reorder and re
 
 ## Layout
 
-The relay board is relatively simple. 
+The relay board is relatively simple. Configuration is completed using the "Pin Select Buttons", and configuration information is displayed on the "Display Screen".
+
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-pin-select.jpg)
+
+## Boot
+
+First step is to plug in your relay board (with the power off) and then switch on your Pi!
+
+The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. By default the board is set to delayed start. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished or the handshake has been received.
+
+See [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]] for more information.
+
+![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
+
+## Enabled
+
+If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
 
 ## Assign GPIO to Relay
-
-First step is to plug your relay board in and switch on your Pi!
 
 To assign a GPIO pin to a relay, repeatedly press the tactile button next to that relay until the display screen shows your required GPIO pin number.
 
@@ -25,18 +39,6 @@ After a short delay the GPIO / Pin number assigned to that relay will be shown:
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-number.jpg)
 
 To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. In the picture above we've assigned a relay to GPIO pin 7.
-
-## Not Enabled
-
-If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished or the handshake has been received.
-
-See [[Start Up Mode|Start Up Mode]] for more information.
-
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
-
-## Enabled
-
-If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
 
 Example:
 
