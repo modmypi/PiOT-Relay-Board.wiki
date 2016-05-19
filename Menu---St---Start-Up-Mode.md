@@ -12,7 +12,7 @@ To select no start up action, choose nA from the menu
 
 In this state the board is active from the moment power is applied.
 
-**WARNING** By default Raspberry Pi does not set all the pins off, which can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
+**WARNING** By default, the Raspberry Pi does not set the GPIO pins at boot, which can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
 
 ### Delayed Start (dL)
 
