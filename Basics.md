@@ -12,6 +12,14 @@ The relay board is relatively simple. Configuration is completed using the "Pin 
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-pin-select.jpg)
 
+The display screen has 3 distinct modes:
+
+* Monitor Mode - Shows boot status and relay on/off status
+* Pin Select Mode - Shows pin numbering system and enables pin/relay assigning
+* Menu Mode - Shows the menu for advanced configuration
+
+The display will always default to monitor mode unless you are either in the menu configuration or selecting a pin.
+
 ## Boot
 
 First step is to plug in your relay board (with the power off) and then switch on your Pi!
@@ -28,7 +36,7 @@ By default the board is set to a 30 second delayed start before it activates any
 
 See [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more information.
 
-## Assign GPIO to Relay (Pin Selection)
+## Assign GPIO to Relay (Pin Select)
 
 To assign a GPIO pin to a relay, repeatedly press the tactile button next to that relay until the display screen shows your required GPIO pin number.
 
