@@ -24,15 +24,17 @@ This deactivates all relays (and ignores the GPIO pins from RPi) for a set time 
 
 [[Menu - dL - Start Up Delay|Menu - dL - Start Up Delay]] 
 
-**WARNING** The PiOT relay will not know if the RPi has been soft rebooted. If this occurs the same warnings of above apply.
+**WARNING** The PiOT relay will not know if the RPi has been soft rebooted. If this occurs the same warnings of above apply. If using the delayed start mode, ensure that your Pi is always power cycled. This ensure that the relays are disable during boot.
 
-### Handshake
+### Handshake (H5)
 
-To select handshake mode, select HS from the menu
+To select handshake mode, select H5 from the menu
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-hs.jpg)
 
-This is the most complicated but also allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. Only one GPIO turns on and off all attached PiOT relays boards, as the signal is shared between them. On boot your user space program can send the signal to notify the boards that should now accept the GPIO pins, and on shutdown your program can signal to the boards to turn off all the relays and ignore the GPIO.
+Handshake mode allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. If you have multiple boards please note that only one GPIO turns on/off all attached PiOT relays boards, as the signal is shared between them. 
+
+On boot your user space program can send the signal to notify the boards that should now accept the GPIO pins, and on shutdown your program can signal to the boards to turn off all the relays and ignore the GPIO.
 
 The signal is four 50mS pulses sent on Pin 3 (GPIO 2) of the RPi. When in this mode pin 3 (GPIO 2) is reserved for this purpose and can not be assigned to a relay. It is recommended that the board is power cycled when selecting this mode.
 
