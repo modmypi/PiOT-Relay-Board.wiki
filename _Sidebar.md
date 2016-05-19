@@ -3,7 +3,7 @@
 [[Installation|Installation]]  
 [[Basics|Basics]]  
 [[Setup|Setup]]  
-[[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]]  
+[[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]  
 [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
 [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
 [[Testing|Testing]]  
