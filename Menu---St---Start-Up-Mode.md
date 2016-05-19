@@ -1,6 +1,6 @@
 # Menu - St - Start Up Mode
 
-The PiOT Relay Board has multiple start up modes which allow you to change the behaviour of the PiOT relay board when power is first applied. These start-up modes are designed to combat "chatter" on the GPIO which can lead to unexpected behavior. 
+The PiOT Relay Board has multiple start up modes which allow you to change the behaviour of the PiOT relay board when power is first applied. These start-up modes are designed to combat "chatter" on the GPIO which can lead to unexpected behavior at boot.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
 
