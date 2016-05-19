@@ -1,4 +1,4 @@
-# Testing
+## Testing
 
 Each relay can be individually tested without the need of setting any GPIO. 
 
