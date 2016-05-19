@@ -1,5 +1,7 @@
+# Testing
 
-Each relay can be individually tested without the need of setting any GPIO.
+Each relay can be individually tested without the need of setting any GPIO. 
+
 To enter test mode for a specific relay, press and hold the button, next to the relay you want to test. The display will light one of the top segments to show that the relay is now be manually tested.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-test.jpg)
