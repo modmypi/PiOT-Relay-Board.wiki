@@ -22,3 +22,5 @@ Alternatively you can set this to pin numbering:
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-pn.jpg)
 
 To assign the relay from the pin number of the header.
+
+Once you've select your chosen number system, hold the right button until the screen reverts to monitor mode.
