@@ -17,6 +17,7 @@ The display screen has 3 distinct modes:
 * Monitor Mode - Shows boot status and relay on/off status
 * Pin Select Mode - Shows pin numbering system and enables pin/relay assigning
 * Menu Mode - Shows the menu for advanced configuration
+* Testing Mode - For individually testing relays
 
 The display will always default to monitor mode unless you are either in the menu configuration or selecting a pin.
 
