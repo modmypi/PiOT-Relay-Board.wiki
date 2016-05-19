@@ -14,3 +14,5 @@ The PiOT relay board also features multiple innovative start-up modes designed t
 The PiOT relay board uses low current (~100mA) PWM (pulse width modulation) to significantly reduce the current required to hold the relays on when compared to other relay boards. This means that relay boards can be stacked up to 5 high without requiring additional external power.
 
 The PiOT relays are also compatible with both 3.3V and 5V, so you don’t need to worry about adjusting your input voltage depending on your microcontroller. Simply select your relay, switch your pin and the PiOT Relay Board will do the rest.
+
+Want to know more about relays? Check out out [[Introduction to Relays|An Introduction to Relays]] here!
