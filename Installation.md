@@ -1,3 +1,5 @@
+# Installation
+
 There are a number of ways to interface your Raspberry Pi with the PiOT Relay board. The one you select depends on your personal preference and set-up! Each relay board is supplied with the following mounting hardware:
 
 * [Extra Tall 40 Pin GPIO Header](http://www.modmypi.com/raspberry-pi/gpio-and-breadboarding/40-pin-gpio-connectors/40-pin-gpio-connector-header-extender-extra-tall/)
