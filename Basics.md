@@ -49,7 +49,7 @@ After a short delay the GPIO / Pin number assigned to that relay will be shown:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-number.jpg)
 
-To change the assigned GPIO or pin on that relay, repeatedly press the same button until your chosen GPIO pin number is shown. Once you've reached the correct number stop pressing the button and wait a few seconds. When the display switches back to monitor mode, your relay/pin will be set.
+To change the assigned GPIO or pin on that relay, repeatedly press the same button until your chosen GPIO pin number is shown. Once you've reached the correct number stop pressing the button and wait a few seconds. When the display switches back to monitor mode, your relay/pin will be set. If you overshoot don't worry, the numbering simply cycles from bottom to top.
 
 Relays can also be set to "nc", which stands for NOT CONNECTED. In this state, that relay is not bound to any GPIO pin, and will not switch. We recommend that you set any unused relays to this state.
 
