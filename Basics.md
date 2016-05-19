@@ -1,6 +1,6 @@
 # Basics
 
-The PiOT relay board enables direct switching of a relay by toggling a GPIO pin on or off. Multiple relays can be assigned to a single pin, or each relay can be assigned to a different GPIO pin. Basic operation involves assigning a GPIO pin to a relay!
+The PiOT relay board enables direct switching of a relay by toggling a GPIO pin on or off. Basic operation involves binding GPIO pins to relays!
 
 One of the key benefits of the PiOT Relay Board is the ability to reorder and re-assign which GPIO fires which relay without any re-wiring. The PiOT Relay Board also has the ability to swap between GPIO numbering (gP) or pin numbering (Pn), depending on your personal preference. To edit this, please see the section on:
 
@@ -24,9 +24,11 @@ See [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]] for more information
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
 
-By default the board is set to a 30 second delayed start before it activates any relays. The start delayed can be configured via the menu from 1 - 99 seconds. Please see [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more information.
+By default the board is set to a 30 second delayed start before it activates any relays. The start delayed can be configured via the menu from 1 - 99 seconds.
 
-## Assign GPIO to Relay
+See [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more information.
+
+## Assign GPIO to Relay (Pin Selection)
 
 To assign a GPIO pin to a relay, repeatedly press the tactile button next to that relay until the display screen shows your required GPIO pin number.
 
@@ -38,14 +40,22 @@ After a short delay the GPIO / Pin number assigned to that relay will be shown:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-number.jpg)
 
-To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. In the picture above we've assigned a relay to GPIO pin 7.
+To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. Once you've reached the correct number stop pressing the button and wait a few seconds. When the display switches off 
+
+Relays can also be set to "nc", which stands for NOT CONNECTED. In this state, that relay is not bound to any GPIO pin, and will not switch.
+
+In the picture above we've assigned a relay to GPIO pin 7.
+
+Multiple relays can be assigned to a single pin, or each relay can be assigned to a different GPIO pin; the combination is entirely up to you.
+
+## Relay Switching
+
+When the relay board is not in pin selection mode or menu mode, it will be in monitor mode.
+
+If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
 
 Example:
 
 Relays 1,2,4 - ON<br />Relay 3 - OFF
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-active-relays.jpg)
-
-## Enabled
-
-If the relay board is active, but no relays are on, the display will be blank. When a relay activates, the active segment on the bottom half of the display will light showing at a glance which relays are on.
