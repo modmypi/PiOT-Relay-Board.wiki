@@ -22,7 +22,7 @@ To select delayed start, choose dl from the menu.
 
 This deactivates all relays (and ignores the GPIO pins from RPi) for a set time period. The default time is 30 seconds, which is usually long enough for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The start up time can be changed:
 
-[[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] 
+[[Menu - dL - Start Up Delay|Menu - dL - Start Up Delay]] 
 
 **WARNING** The PiOT relay will not know if the RPi has been soft rebooted. If this occurs the same warnings of above apply.
 
