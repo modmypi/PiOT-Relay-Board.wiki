@@ -23,24 +23,20 @@ There's a trick to inserting the header into the PiOT Relay Board which is detai
 
 [[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]
 
+### IDC Ribbon Cable Connection
+
+Using an IDC cable, connect the relay board to the RPi 2 / 3. Making sure pin 1 of the relay board matches up with pin 1 of the RPi.
+
+![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-mount.jpg)
+
+![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-pin1.jpg)
+
 ## RPi Zero
 
 Solder the pin header to the underside of the of the board
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-header.jpg)
 
-then plug the RPi Zero directly into the board (no need for mounting kit, its nice and secure just from the header)
+Then plug the RPi Zero directly into the board. You can use the mounting stand-off's to secure it if you wish.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/zero-relay.jpg)
-
-### IDC Connection
-
-Using the included IDC cable, connect the relay board to the RPi 2 / 3. Making sure pin 1 of the relay board matches up with pin 1 of the RPi.
-
-![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-mount.jpg)
-
-![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-pin1.jpg)
-
-## PiOT Node
-
-Coming soon....
