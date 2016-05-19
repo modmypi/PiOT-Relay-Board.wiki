@@ -16,9 +16,9 @@ This will enter the menu, which will first display "Io".
 
 The set up menu has three options:
 
-* [[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]  
-* [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
-* [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
+* [[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]
+* [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]
+* [[Menu - dL - Start Up Delay|Menu - dL - Start Up Delay]]  
 
 To change the menu item that you with to configure (Io, St or dt) cycle through by pressing the right button.
 
