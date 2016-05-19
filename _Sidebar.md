@@ -2,7 +2,7 @@
 [[An Introduction to Relays|An Introduction to Relays]]  
 [[Installation|Installation]]  
 [[Basics|Basics]]  
-[[Setup|Setup]]  
+[[Menu - Accessing|Menu - Accessing]  
 [[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]  
 [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
 [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
