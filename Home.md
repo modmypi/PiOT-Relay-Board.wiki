@@ -15,4 +15,4 @@ The PiOT relay board uses low current (~100mA) PWM (pulse width modulation) to s
 
 The PiOT relays are also compatible with both 3.3V and 5V, so you don’t need to worry about adjusting your input voltage depending on your microcontroller. Simply select your relay, switch your pin and the PiOT Relay Board will do the rest.
 
-Want to know more about relays? Check out out [[Introduction to Relays|An Introduction to Relays]] here!
+Want to know more about relays? Check out out [[Introduction to Relays|An Introduction to Relays]] here! Or, if you're ready to get started with your PiOT Relay Board, check the [[Installation Section|Installation]]!
