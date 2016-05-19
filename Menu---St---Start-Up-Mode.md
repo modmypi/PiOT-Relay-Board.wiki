@@ -1,6 +1,6 @@
 # Menu - St - Start Up Mode
 
-This allows you to change the behaviour of the PiOT relay board when power is first applied.
+The PiOT Relay Board has multiple start up modes which allow you to change the behaviour of the PiOT relay board when power is first applied. These start-up modes are designed to combat "chatter" on the GPIO which can lead to unexpected behavior. 
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
 
@@ -10,9 +10,9 @@ To select no start up action, choose NA from the menu
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-na.jpg)
 
-the board is active from the moment power is applied.
+In this state the board is active from the moment power is applied.
 
-**WARNING** by default the RPi boards do not set all the pins to GPIO and can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
+**WARNING** by default Raspberry Pi does not set all the pins off, which can cause random relay changes when booting. This may cause undesirable behaviour with your connected hardware and should only be used if you are sure of consequences.
 
 ### Delayed start
 
