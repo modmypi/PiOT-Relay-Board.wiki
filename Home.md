@@ -11,7 +11,7 @@ The PiOT relay board allows you to bond a GPIO pin to a relay with the touch of 
 The on-board display can be configured to show the Pi's BCM or Pin number system for GPIO/relay bonding, and also demonstrates visual feedback of the relay on/off status for easy monitoring. The display can also be used to test relays before configuring them with your Pi, in addition to providing menu access for setting configuration.
 The PiOT relay board also features multiple innovative start-up modes designed to combat "chatter" on the GPIO which can lead to unexpected behaviour. Variable delayed start-up allows users to pause activation of the relays for a short period during boot, ensuring that GPIO pins are correctly set prior to use, or the alternative handshake mode utilises a specific pulse train to enable activation and de-activation of the relay board at the user's will. No more accidental switching of relays at boot!
 
-The PiOT relay board uses low current (~100mA) PWM (pulse width modulation) to significantly reduce the current required to hold the relays on when compared to other relay boards. This means that relay boards can be stacked up to 5 high without requiring additional external power.
+The PiOT relay board uses a low current ~100mA (with all relays switched on) PWM (pulse width modulation) signal to significantly reduce the current required to hold the relays on when compared to other relay boards. This means that relay boards can be stacked up to 5 high without requiring additional external power.
 
 The PiOT relays are also compatible with both 3.3V and 5V, so you don’t need to worry about adjusting your input voltage depending on your microcontroller. Simply select your relay, switch your pin and the PiOT Relay Board will do the rest.
 
