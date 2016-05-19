@@ -1,3 +1,5 @@
+# An Introduction to Relays
+
 Microcontrollers, like the Raspberry Pi, use relatively small voltages (3.3V/5V) and produce only tiny electrical currents (~50mA) on their I/O pins. This is perfect for powering, reading, and switching devices like buttons, LED’s and small sensors. 
 
 It’s a safe voltage and current for tinkering, as you’re unlikely to receive an electric shock at this level. In addition to this, many devices, especially sensors, are very sensitive to interference. This is one of the primary reasons that microcontrollers, which are regularly integrated with sensors, are designed with low driving voltage and current in mind.
