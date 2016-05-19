@@ -1,4 +1,4 @@
-[[Home|Home]]  
+[[The PiOT Relay Board|The PiOT Relay Board]]  
 [[An Introduction to Relays|An Introduction to Relays]]  
 [[Installation|Installation]]  
 [[Basics|Basics]]  
