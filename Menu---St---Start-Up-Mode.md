@@ -4,9 +4,9 @@ The PiOT Relay Board has multiple start up modes which allow you to change the b
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
 
-### None (NA)
+### None (nA)
 
-To select no start up action, choose NA from the menu
+To select no start up action, choose nA from the menu
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-na.jpg)
 
