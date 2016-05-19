@@ -1,3 +1,4 @@
+# Menu - St - Start Up Mode
 
 This allows you to change the behaviour of the PiOT relay board when power is first applied.
 
