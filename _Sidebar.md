@@ -1,6 +1,7 @@
 [[The PiOT Relay Board|Home]]  
 [[An Introduction to Relays|An Introduction to Relays]]  
 [[Installation|Installation]]  
+[[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]
 [[Basics|Basics]]  
 [[Menu - Access|Menu - Access]]  
 [[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]  
