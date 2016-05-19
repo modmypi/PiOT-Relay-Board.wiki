@@ -5,7 +5,7 @@
 [[Setup|Setup]]  
 [[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]]  
 [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
-[[dt - Start Up Delay|Start Up Delay]]  
+[[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
 [[Testing|Testing]]  
 [[Example Python|Example Python]]  
 [[Ribbon Cable Origami|Ribbon Cable Origami]]  
