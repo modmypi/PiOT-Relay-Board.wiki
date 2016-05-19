@@ -2,25 +2,25 @@
 
 The PiOT relay board enables direct switching of a relay through switching a GPIO pin on or off. To do this we need to assign a GPIO pin to a relay!
 
-## Assign GPIO to Relay
-
-First step is to plug your relay board in and switch on your Pi!
-
 One of the key benefits of the PiOT Relay Board is the ability to reorder and re-assign which GPIO fires which relay without any re-wiring. The PiOT Relay Board also has the ability to swap between GPIO numbering (gP) or pin numbering (Pn), depending on your personal preference. To edit this, please see the section on:
 
 [[Menu - IO - Pin Numbering|Menu - IO - Pin Numbering]]  
 
-To assign a GPIO pin to a relay, repeatedly press the button next to that relay until the display screen shows that GPIO pin's number that you want to assign.
+## Assign GPIO to Relay
 
-On the first press it will show the numbering scheme (either GP for GPIO numbering or Pn for pin numbering).
+First step is to plug your relay board in and switch on your Pi!
+
+To assign a GPIO pin to a relay, repeatedly press the tactile button next to that relay until the display screen shows your required GPIO pin number.
+
+On the first press it will show the numbering scheme (either GP for GPIO numbering or Pn for pin numbering):
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-numbering.jpg)
 
-After a short delay the GPIO / Pin number assigned to that relay will be shown.
+After a short delay the GPIO / Pin number assigned to that relay will be shown:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-number.jpg)
 
-To change the assigned GPIO or pin, continue pressing the button until the correct number is shown
+To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. In the picture above we've assigned a relay to GPIO pin 7.
 
 ## Not Enabled
 
