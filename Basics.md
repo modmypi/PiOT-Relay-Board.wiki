@@ -82,3 +82,6 @@ Press the button again to toggle the relay on and off. The bottom segment will l
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-test-active.jpg)
 
 To exit test mode, either do nothing for a few seconds or press and hold the relay button.
+
+Now we've covered the basic functionality of the PiOT board, it's time to get some code on our Pi:
+
