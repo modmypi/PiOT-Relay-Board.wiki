@@ -85,3 +85,4 @@ To exit test mode, either do nothing for a few seconds or press and hold the rel
 
 Now we've covered the basic functionality of the PiOT board, it's time to get some code on our Pi:
 
+[[Example Python|Example Python]]  
