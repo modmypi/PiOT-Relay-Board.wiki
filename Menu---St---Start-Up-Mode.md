@@ -20,7 +20,7 @@ To select delayed start, choose dl from the menu.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-dl.jpg)
 
-This deactivates all relays (and ignores the GPIO pin states from RPi) for a set time period. The default time is 30 seconds, which is usually long enough for the RPi to boot and for the user space programs to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The start up time can be changed:
+This deactivates all relays (and ignores the GPIO pin states from RPi) for a set time period. The default time is 30 seconds, which is usually long enough for the RPi to boot and for the user's program to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The start up time can be changed:
 
 [[Menu - dL - Start Up Delay|Menu - dL - Start Up Delay]] 
 
