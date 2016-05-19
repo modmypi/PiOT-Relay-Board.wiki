@@ -19,6 +19,10 @@ Using the extra tall 40 pin header, plug the relay board to the Pi. Make sure pi
 
 Connecting the relay in this manner allows multiple relays to be stacked on top of each other.
 
+There's a trick to inserting the header into the PiOT Relay Board which is detailed in the section:
+
+[[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]
+
 ## RPi Zero
 
 Solder the pin header to the underside of the of the board
