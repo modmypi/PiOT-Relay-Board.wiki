@@ -20,7 +20,7 @@ The set up menu has three options:
 * [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
 * [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
 
-To which can be accessed by pressing the right button
+To change the menu option that you with to configure (Io, St or dt) cycle through by pressing the right button.
 
 To change the menu option press either of the middle two buttons.
 
