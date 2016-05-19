@@ -38,7 +38,7 @@ See [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]] for more informati
 
 ## Assign GPIO to Relay (Pin Select)
 
-To assign a GPIO pin to a relay, repeatedly press the tactile button next to that relay until the display screen shows your required GPIO pin number.
+To assign a GPIO pin to a relay, enter Pin Select Mode. To do this simply press the pin select button next to relay you wish to bind to a GPIO pin.
 
 On the first press it will show the numbering scheme (either GP for GPIO numbering or Pn for pin numbering):
 
@@ -48,7 +48,9 @@ After a short delay the GPIO / Pin number assigned to that relay will be shown:
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-number.jpg)
 
-To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. Once you've reached the correct number stop pressing the button and wait a few seconds. When the display switches off 
+To change the GPIO pin that the relay is bound to, repeatedly press the same tactile button next to that relay until the display screen shows your required GPIO pin number.
+
+To change the assigned GPIO or pin, continue pressing the button until the correct number is shown. Once you've reached the correct number stop pressing the button and wait a few seconds. When the display switches back to monitor mode, your relay/pin will be set.
 
 Relays can also be set to "nc", which stands for NOT CONNECTED. In this state, that relay is not bound to any GPIO pin, and will not switch.
 
