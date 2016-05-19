@@ -20,12 +20,12 @@ The set up menu has three options:
 * [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
 * [[Menu - dt - Start Up Delay|Menu - dt - Start Up Delay]]  
 
-To change the menu option that you with to configure (Io, St or dt) cycle through by pressing the right button.
+To change the menu item that you with to configure (Io, St or dt) cycle through by pressing the right button.
 
-To change the menu option press either of the middle two buttons.
+Once the display shows the item you wish to configure, wait a few seconds. The menu will then display the currently configured option for that item.
+
+To edit that option you can cycle through by pressing either of the middle two buttons.
 
 ![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-option-change.jpg)
 
-Using this system to navigate the menu you can access the options for:
-
-
+Once you're happy with your selection, hold the right button until the screen returns to monitor mode.
