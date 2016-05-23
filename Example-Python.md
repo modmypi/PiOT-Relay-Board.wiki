@@ -26,6 +26,8 @@ Then run the script from the command line.
 
 You can toggle GPIO pins on/off by clicking them individually (red/off, green/on). To test a relay, simply [assign a GPIO pin to a relay](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics) and toggle that GPIO pin. You should be rewarded with a tactile click as the relay switches.
 
-To toggle the output, press the button representing the header pin, or use the toggle all to turn them all on or off. A relay must be assigned to this pin or GPIO number (see [[Pin Numbering]] for how to assign relays to pin numbers).
+The toggle button can be used to (you guessed it!) toggle all the GPIO pins on or off!
 
 The Connect / Disconnect button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. This only has an effect if the PiOT relay board is set to handshake start up mode (see [[Start Up Mode]] for more information).
+
+The code itself is free to use for your own application!
