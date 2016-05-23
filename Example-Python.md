@@ -21,7 +21,7 @@ Simply clone the repository.
 
 Then run the script from the command line.
 
-`./piot5.py`
+`sudo python PiOT-Relay-Board/piot5.py`
 
 The Connect / Disconnect button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. This only has an effect if the PiOT relay board is set to handshake start up mode (see [[Start Up Mode]] for more information).
 
