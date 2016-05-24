@@ -1,6 +1,6 @@
 # Example Python
 
-Included in this repository is a complete example application to drive the relay board, including handshake enable / disable and driving on / off all the relays. This code may be freely adapted for your own application.
+The [code section of this repository](https://github.com/modmypi/PiOT-Relay-Board) includes a complete GUI based example application which can be used to drive the relay board. This code also includes handshake enable/disable. This code may be freely adapted for your own application.
 
 ### Dependencies
 
@@ -23,6 +23,8 @@ Then run the script from the command line.
 `sudo python PiOT-Relay-Board/piot5.py`
 
 [[images/piot3.png]]
+
+This will bring up a Tkinter GUI interface for switching your Pi's GPIO pins (and their bonded relays).
 
 You can toggle GPIO pins on/off by clicking them individually (red/off, green/on). To test a relay, simply [assign a GPIO pin to a relay](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics) and toggle that GPIO pin. You should be rewarded with a tactile click as the relay switches.
 
