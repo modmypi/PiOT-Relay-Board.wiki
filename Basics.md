@@ -25,7 +25,7 @@ The display will always default to monitor mode unless you are either in the men
 
 First step is to plug in your relay board (with the power off) and then switch on your Pi!
 
-**We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching.**
+**WARNING: We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching.**
 
 The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished, or the handshake has been received.
 
