@@ -26,7 +26,7 @@ Then run the script from the command line.
 
 This will bring up a Tkinter GUI interface for switching your Pi's GPIO pins (and their bonded relays).
 
-You can toggle GPIO pins on/off by clicking them individually (red/off, green/on). To test a relay, simply [assign a GPIO pin to a relay](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics) and toggle that GPIO pin. You should be rewarded with a tactile click as the relay switches.
+You can toggle GPIO pins on/off by clicking them individually (red/off, green/on). To test a relay, simply [assign a GPIO pin to a relay](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#assign-gpio-to-relay-pin-select) and toggle that GPIO pin. You should be rewarded with a tactile click as the relay switches.
 
 The "Toggle All" button can be used to (you guessed it!) toggle all the GPIO pins on or off!
 
