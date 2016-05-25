@@ -6,8 +6,8 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 
 Each relay has three connection points:
 
-NO - Normally Open
-NC - Normally Closed
+NO - Normally Open  
+NC - Normally Closed  
 COM - Common Point
 
 You should only ever connected between
