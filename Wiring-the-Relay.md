@@ -8,7 +8,7 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 
 **If you choose to follow the instructions in this Wiki, you do so at your own risk. Please check your connections and test them before turning the power on. We accept no responsibility for your project, or the injury that it causes. You take full responsibility for your actions, and undertake any projects at your own risk.**
 
-**Please be careful. **
+**Please be careful.**
 
 Now. . .
 
