@@ -1,6 +1,6 @@
 # Basics
 
-**WARNING: We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself - you have been warned.**
+**WARNING: We wholly recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself - you have been warned.**
 
 The PiOT relay board enables direct switching of a relay by toggling a GPIO pin on or off. Basic operation involves binding GPIO pins to relays!
 
