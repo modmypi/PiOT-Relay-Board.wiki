@@ -16,6 +16,7 @@ Now. . .
 
 Each relay has three connection points. The relay is designed to connect, and switch a circuit between these connection points. Most circuits will use two of these points only: either NO & COM or NC & COM. In most applications, you will only have two wires into each relay (unless you're switching between two common circuits).
 
+Each relay is electrically disconnected from the next, so you can wire in multiple discreet circuits into to a single PiOT relay board.
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block2.jpg)
 
@@ -30,4 +31,4 @@ The common point is your Ground, or common point - the switching point of your c
 
 ## The Lamp Example
 
-Again, this 
+Again, this example uses mains voltage. Because of this 
