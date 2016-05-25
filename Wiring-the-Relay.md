@@ -8,6 +8,8 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 
 **If you choose to follow the instructions in this tutorial, you do so at your own risk. Please check your connections and test them before turning the power on. We accept no responsibility for your project, or the risk/damage/fire/shock/injury/death/loss that it causes. You take full responsibility for your actions/project/creation, and do so at your own risk.**
 
+Phew. . . 
+
 [Relays are just electronic switches](https://github.com/modmypi/PiOT-Relay-Board/wiki/An-Introduction-to-Relays), similar to any other switch you use every day, like those in a light switch, or a plug socket. The difference is that relays are controlled electronically, as opposed to physically pressing a button.
 
 Each relay has three connection points. The relay is designed to connect, and switch a circuit between two of these points only, either NO & COM or NC & COM. In most applications, you will only have two wires into each relay (unless you're switching between two common circuits).
