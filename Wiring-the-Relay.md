@@ -10,6 +10,8 @@ NO - Normally Open
 NC - Normally Closed  
 COM - Common Point
 
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block.jpg)
+
 You should only ever connected between
 
 Each relay is electrically disconnected from the next.
