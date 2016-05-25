@@ -31,8 +31,17 @@ The common point is your Ground, or common point - the switching point of your c
 
 ## The Lamp Example
 
-Again - this example uses mains voltage. Because of this we need to take a number of precautions:
+Again - this example uses mains voltage. Because of this, we need to take a number of precautions:
 
 1. The PiOT relay board and Raspberry Pi will be encased at all times.
 2. All configuration will be completed prior to connecting the circuit.
 3. All connections will be tested with a multimeter prior to connecting/disconnecting circuitry
+
+So, this is a typical desktop lamp! It's connected to the power supply via the mains, and it's on/off switching is achieved using the rocker switch. We're going to remove that switch and replace it with a Raspberry Pi and PiOT Relay Board, turning our regular desktop lamp into a super-cyborg ultimate lamp!
+
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-1.JPG)
+
+Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and spliced the wires. It's a simple circuit, two wires (positive - brown, and negative - blue)
+
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
+
