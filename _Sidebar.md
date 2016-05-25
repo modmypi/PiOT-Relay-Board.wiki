@@ -4,6 +4,7 @@
 [[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]
 [[Basics|Basics]]  
 [[Example Python|Example Python]]  
+[[Wiring the Relay|Wiring the Relay]]  
 [[Menu - Access|Menu - Access]]  
 [[Menu - Io - Pin Numbering|Menu - Io - Pin Numbering]]  
 [[Menu - St - Start Up Mode|Menu - St - Start Up Mode]]  
