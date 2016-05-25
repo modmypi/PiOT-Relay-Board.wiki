@@ -4,4 +4,12 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 
 **WARNING: This example utilises mains voltage to switch a lamp. We wholly recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself - you have been warned.**
 
+Each relay has three connection points:
 
+NO - Normally Open
+NC - Normally Closed
+COM - Common Point
+
+You should only ever connected between
+
+Each relay is electrically disconnected from the next.
