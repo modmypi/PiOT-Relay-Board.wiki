@@ -45,3 +45,4 @@ Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and 
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
 
+We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi.
