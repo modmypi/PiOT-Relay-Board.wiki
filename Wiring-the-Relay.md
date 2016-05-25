@@ -25,7 +25,7 @@ In a normally closed circuit, there is constant contact between NC & COM. Theref
 **COM - Common Point**
 The common point is your Ground, or common point - the switching point of your circuit.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block.jpg)
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block2.jpg)
 
 Each relay is electrically disconnected from the next, so you can wire in multiple discreet circuits to a single PiOT relay board.
 
