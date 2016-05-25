@@ -4,7 +4,7 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 
 **WARNING: This example utilises mains voltage to switch a lamp. We wholly recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself.**
 
-**Please make sure that you read and understand how your relay board works, the voltage and current it is rated for, and the risks involved in your project before attempting to put it together. Seek professional and qualified assistance before undertaking any high power projects.**
+**Please make sure that you read and understand how your relay board works, the voltage and current it is rated for, and the risks involved in your project before attempting to put it together.**
 
 **If you choose to follow the instructions in this Wiki, you do so at your own risk. Please check your connections and test them before turning the power on. We accept no responsibility for your project, or the injury that it causes. You take full responsibility for your actions, and undertake any projects at your own risk.**
 
