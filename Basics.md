@@ -1,5 +1,7 @@
 # Basics
 
+**WARNING: We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself - you have been warned.**
+
 The PiOT relay board enables direct switching of a relay by toggling a GPIO pin on or off. Basic operation involves binding GPIO pins to relays!
 
 One of the key benefits of the PiOT Relay Board is the ability to reorder and re-assign which GPIO fires which relay without any re-wiring. The PiOT Relay Board also has the ability to swap between GPIO numbering (gP) or pin numbering (Pn), depending on your personal preference. To edit this, please see the section on:
@@ -24,8 +26,6 @@ The display will always default to monitor mode unless you are either in the men
 ## Boot
 
 First step is to plug in your relay board (with the power off) and then switch on your Pi!
-
-**WARNING: We recommend that you fully configure your relays and assigned GPIO's before plugging in the circuits that the relays will be switching. High current and high voltage sources, such as mains electricity can and does kill. If undertaking a project of this scope, please take all the necessary precautions required to protect yourself - you have been warned! **
 
 The PiOT Relay Board utilises configurable start up modes to negate GPIO chatter. If either delayed start or handshake modes are enabled the display with show two horizontal lines, until either the time delay has finished, or the handshake has been received.
 
