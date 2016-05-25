@@ -33,6 +33,6 @@ The common point is your Ground, or common point - the switching point of your c
 
 Again - this example uses mains voltage. Because of this we need to take a number of precautions:
 
-1. The PiOT relay board and Raspberry Pi will be encased.
+1. The PiOT relay board and Raspberry Pi will be encased at all times.
 2. All configuration will be completed prior to connecting the circuit.
-3. All connections will be tested with a multimeter 
+3. All connections will be tested with a multimeter prior to connecting/disconnecting circuitry
