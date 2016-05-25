@@ -9,18 +9,17 @@ Once you've [assigned your relay pins](https://github.com/modmypi/PiOT-Relay-Boa
 Each relay has three connection points:
 
 **NO - Normally Open**  
-In a normally open
+In a normally open circuit, there is no contact between NO & COM. Therefore the circuit you are switching is "Open", and the connected circuit will be turned off. When you trigger, the relay will connect the NO and COM points, closing the circuit and turning it on.
 
 **NC - Normally Closed**  
+In a normally closed circuit, there is constant contact between NC & COM. Therefore the circuit you are switching is "Closed", and the connected circuit will be constantly turned on. when you trigger, the relay disconnects the NC and COM points, opening the circuit and turning it off.
+
 **COM - Common Point**
+
+
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block.jpg)
 
-COM - Common connection--> it is the center terminal, It is hot as power to the load is connected at this terminal.
-
-NO Normally open ---> It acts like a switch,since it is open - there will be no contact between COM and NO, When we trigger the relay module, it connects to COM by the electromagnet inside the relay and supply to the load is provided,which powers up the light.Thus the circuit is closed until we trigger the state to low in relay.
-
-NC Normally closed---->It is always in contact with COM, even when relay is not powered.when we trigger the relay it opens the circuit, so the connection is lost. it behaves just opposite to NO.
 You should only ever connected between
 
 Each relay is electrically disconnected from the next.
