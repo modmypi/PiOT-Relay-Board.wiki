@@ -69,8 +69,8 @@ You can check that the relay has toggled by the [relay switch signal](https://gi
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-3.JPG)
 
-As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **turn everything off** and wire in my circuit to the relay.
+As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **turn everything off** and wire in my circuit to the relay. We want the circuit to be open (lamp off), so I've connected the break across the NO and COM pins.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.JPG)
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-8.jpg)
 
 
