@@ -63,7 +63,7 @@ I'm then going to [assign a relay to a GPIO pin](https://github.com/modmypi/PiOT
 
 Before wiring, we need to test that the relay is firing correctly. Using the [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python), we first need to use the "Connect/Disconnect" button to send the handshake signal and connect the PiOT Relay Board to the Pi. Next, try toggling your Relay with your chosen GPIO pin, in this case I've selected GPIO03:
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-4.JPG)
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-8.jpg)
 
 You can check that the relay has toggled by the [relay switch signal](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#relay-switching) on the display.
 
@@ -71,6 +71,6 @@ You can check that the relay has toggled by the [relay switch signal](https://gi
 
 As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **turn everything off** and wire in my circuit to the relay. We want the circuit to be open (lamp off), so I've connected the break across the NO and COM pins.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-8.jpg)
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.jpg)
 
 
