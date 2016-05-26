@@ -41,11 +41,19 @@ So, this is a typical desktop lamp! It's connected to the power supply via the m
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-1.JPG)
 
-Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and spliced the wires. It's a simple circuit, two wires (positive - brown, and negative - blue)
+Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and spliced the wires. It's a simple circuit, two wires (positive - brown, and negative - blue).
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
 
-We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi. Wiring is simple, we need to connect the circuit across the NO & COM pins. However, before we wire in our circuit, we need to configure the relay.
+We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi. We therefore need to create a break in our circuit, and we'll use or relay to connect the two broken points. I've therefore reconnected the negative line, re-soldered and wrapped it. We'll switch across the break in the positive line.
+
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-5.JPG)
+
+Tidying up read to insert into the Relay Board
+
+![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-6.JPG)
+
+Wiring into the relay is simple, we need to connect the circuit across the NO & COM pins. **However, before we wire in our circuit, we need to configure the relay.**
 
 I'm going to set the board to [handshake mode](https://github.com/modmypi/PiOT-Relay-Board/wiki/Menu---St---Start-Up-Mode#handshake-h5) to ensure our light doesn't accidentally switch when the Pi boots.
 
