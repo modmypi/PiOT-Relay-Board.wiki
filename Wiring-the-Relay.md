@@ -45,12 +45,16 @@ Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and 
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
 
-We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi. Wiring is simple, we need to connect the circuit across the NO & COM pins. Before we wire in our circuit, we need to configure the relay.
+We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi. Wiring is simple, we need to connect the circuit across the NO & COM pins. However, before we wire in our circuit, we need to configure the relay.
 
-I'm going to set the board to [handshake mode](https://github.com/modmypi/PiOT-Relay-Board/wiki/Menu---St---Start-Up-Mode#handshake-h5) to ensure our light doesn't actually switch when the Pi boots.
+I'm going to set the board to [handshake mode](https://github.com/modmypi/PiOT-Relay-Board/wiki/Menu---St---Start-Up-Mode#handshake-h5) to ensure our light doesn't accidentally switch when the Pi boots.
 
 I'm then going to [assign a relay to a GPIO pin](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#assign-gpio-to-relay-pin-select). As I'm only using one relay, I'm going to turn the remaining four relays off by setting them to NC. Use the on board tactile buttons to cycle through until NC is displayed.
 
 Next, I'm going to assign my Relay 1 to GPIO pin 3, by cycling that relays button through to "3".
 
 Before wiring, we need to test that the relay is firing correctly. Using the [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python), we first need to use the "Connect/Disconnect" button to send the handshake signal and connect the PiOT Relay Board to the Pi. Next, try toggling your Relay with your chosen GPIO pin, in this case I've selected GPIO03 - You can check that the relay has toggled by the [relay switch signal](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#relay-switching) on the display.
+
+As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **turn everything off** and wire in my circuit to the relay.
+
+
