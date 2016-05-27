@@ -73,4 +73,4 @@ As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.JPG)
 
-
+Now the lid can go onto the PiOT Relay board case to ensure that there are no "bare" live wires.
