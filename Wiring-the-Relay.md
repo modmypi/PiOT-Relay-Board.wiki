@@ -74,10 +74,14 @@ As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **
 
 Now the lid can go onto the PiOT Relay board case to ensure that there are no "bare" live wires, and we can turn our Raspberry Pi on. Once it's switched on, we can load up our [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python).
 
-Next, switch the power on to the lamp. As the relay is currently in handshake mode the lamp will remain off. You then use the connect/disconnect button to send the handshake signal to the PiOT Relay board, turning it on.
+Next, switch the power on to the lamp! If you haven't got our warnings yet, here's another - this is a live mains voltage - be careful. Ensure that any live wires are fully enclosed/covered/sleeved and secured to ensure they can't be pulled out.
+
+As the relay is currently in handshake mode the lamp will remain off. You then use the connect/disconnect button to send the handshake signal to the PiOT Relay board, turning it on.
 
 Finally, you can now switch the lamp by toggling GPIO003 - this is demonstrated in the video below:
 
 <a href="http://www.youtube.com/watch?v=ArB1vpQuW00
 " target="_blank"><img src="http://img.youtube.com/vi/ArB1vpQuW00/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
+
+When you're finished, remember to switch off the mains voltage before making any changes, or moving the set up to deployment.
