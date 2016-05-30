@@ -35,7 +35,6 @@ Again - this example uses mains voltage. Because of this, we need to take a numb
 
 1. The PiOT relay board will be encased at all times.
 2. All configuration will be completed prior to connecting the circuit.
-3. All connections will be tested with a multimeter prior to connecting/disconnecting circuitry
 
 So, this is a typical desktop lamp! It's connected to the power supply via the mains, and it's on/off switching is achieved using the rocker switch. We're going to remove that switch and replace it with a Raspberry Pi and PiOT Relay Board, turning our regular desktop lamp into a super-cyborg ultimate lamp!
 
@@ -73,7 +72,11 @@ As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.JPG)
 
-Now the lid can go onto the PiOT Relay board case to ensure that there are no "bare" live wires.
+Now the lid can go onto the PiOT Relay board case to ensure that there are no "bare" live wires, and we can turn our Raspberry Pi on. Once it's switched on, we can load up our [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python).
+
+Next, switch the power on to the lamp. As the relay is currently in handshake mode the lamp will remain off. You then use the connect/disconnect button to send the handshake signal to the PiOT Relay board, turning it on.
+
+Finally, you can now switch the lamp by toggling GPIO003 - this is demonstrated in the video below:
 
 <a href="http://www.youtube.com/watch?v=ArB1vpQuW00
 " target="_blank"><img src="http://img.youtube.com/vi/ArB1vpQuW00/0.jpg" 
