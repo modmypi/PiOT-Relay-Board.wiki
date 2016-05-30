@@ -49,7 +49,7 @@ We want our circuit to be "Normally Open", e.g. we want the lamp to be turned of
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-5.JPG)
 
-Tidying up read to insert into the Relay Board
+Tidying up ready to insert into the Relay Board
 
 ![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-6.JPG)
 
