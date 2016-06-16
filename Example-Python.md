@@ -38,4 +38,6 @@ If you've set your start up mode to [handshake](https://github.com/modmypi/PiOT-
 
 The "Connect / Disconnect" button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. This only has an effect if the PiOT relay board is set to handshake start up mode. **If handshake mode is selected, the relay will not initiate until this signal has been received.** You can disconnect any attached relay boards by pressing this button again.
 
+If handshake mode is enabled, Pin 3 will be disabled for use for relay assignment.
+
 The code itself is free to use for your own application!
