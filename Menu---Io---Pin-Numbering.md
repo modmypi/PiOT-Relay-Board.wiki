@@ -5,7 +5,9 @@ There are a couple of ways to number the pins of the GPIO header on the RPi, and
 * GPIO numbering (gP), also known as BCM, refers to the channel numbers of the GPIO pins.
 * Pin numbering (Pn), refers to the physical layout of the RPi GPIO pins.
 
-See [here](http://pi4j.com/pins/model-b-plus.html) for more information.
+See [here](http://www.savagehomeautomation.com/piot-relay#pin_numbering_scheme) for more information, or checkout the Pin Diagram below for clarification.
+
+![](http://www.modmypi.com/image/data/git/piot/relay/piot-relay-board-pinout.png)
 
 To change how the numbers appear on the PiOT relay board you need to access the IO menu. To access the menu, follow the [[Menu - Access|Menu - Access]] guide.
 
