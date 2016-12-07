@@ -1,7 +1,7 @@
 [[The PiOT Relay Board|Home]]  
 [[An Introduction to Relays|An Introduction to Relays]]  
 [[Installation|Installation]]  
-[[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]
+[[Inserting PiOT Relay Header|Inserting PiOT Relay Header]]  
 [[Basics|Basics]]  
 [[Example Python|Example Python]]  
 [[Wiring the Relay|Wiring the Relay]]  
