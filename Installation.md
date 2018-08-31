@@ -17,7 +17,7 @@ There are two ways to connect your B+/2/3 to the relay. You can either mount the
 
 Using the extra tall 40 pin header, plug the relay board to the Pi. Make sure pin 1 of the relay matches up with pin 1 of the RPi.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/pi3-top-mount.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/pi3-top-mount.jpg)
 
 Connecting the relay in this manner allows multiple relays to be stacked on top of each other.
 
@@ -29,21 +29,21 @@ There's a trick to inserting the header into the PiOT Relay Board which is detai
 
 Using an IDC cable, connect the relay board to the RPi 2 / 3. Making sure pin 1 of the relay board matches up with pin 1 of the RPi. You'll need a [ribbon cable](http://www.modmypi.com/raspberry-pi/gpio-and-breadboarding/40-pin-ribbon-cables) and a [40 Pin Header](http://www.modmypi.com/electronics/headers/zero-male-header-40-pin-2-x-20/)
 
-![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-mount.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/pi3-idc-mount.jpg)
 
 Pin 1 and Pin 40 are labelled on the PiOT Relay Board silkscreen for reference.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/pi3-idc-pin1.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/pi3-idc-pin1.jpg)
 
 ## RPi Zero
 
 Solder a [40 Pin Header](http://www.modmypi.com/electronics/headers/zero-male-header-40-pin-2-x-20/) to the underside of the of the board
 
-![](http://www.modmypi.com/image/data/git/piot/relay/zero-header.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/zero-header.jpg)
 
 Then plug the RPi Zero directly into the board. You can use the mounting stand-off's to secure it if you wish.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/zero-relay.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/zero-relay.jpg)
 
 Once installed, we're ready to look at the basic control operation:
 
