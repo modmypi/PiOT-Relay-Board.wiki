@@ -34,7 +34,7 @@ The "Toggle All" button can be used to (you guessed it!) toggle all the GPIO pin
 
 If you've set your start up mode to [handshake](https://github.com/modmypi/PiOT-Relay-Board/wiki/Menu---St---Start-Up-Mode#handshake-h5), the PiOT Relay board will display two horizontal lines to indicate that the relay board is disabled. The board will stay in this state on boot until the handshake signal is received:
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-display-not-enabled.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-display-not-enabled.jpg)
 
 The "Connect / Disconnect" button sends the handshake signal on pin 3 (GPIO 2) to the attached relay board. This only has an effect if the PiOT relay board is set to handshake start up mode. **If handshake mode is selected, the relay will not initiate until this signal has been received.** You can disconnect any attached relay boards by pressing this button again.
 
