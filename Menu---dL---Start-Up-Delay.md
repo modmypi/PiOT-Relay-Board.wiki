@@ -2,7 +2,7 @@
 
 The third menu option (dL) is used for the selection of the start-up delay time:
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-dt.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-dt.jpg)
 
 This sets the delay period for delayed start. 
 
