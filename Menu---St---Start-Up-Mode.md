@@ -2,13 +2,13 @@
 
 The PiOT Relay Board has multiple start up modes which allow you to change the behaviour of the PiOT relay board when power is first applied. These start-up modes are designed to combat "chatter" on the GPIO which can lead to unexpected behavior at boot.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-st.jpg)
 
 ### None (nA)
 
 To select no start up action, choose nA from the menu
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-na.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-st-na.jpg)
 
 In this state the board is active from the moment power is applied.
 
@@ -18,7 +18,7 @@ In this state the board is active from the moment power is applied.
 
 To select delayed start, choose dl from the menu.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-dl.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-st-dl.jpg)
 
 This deactivates all relays (and ignores the GPIO pin states from RPi) for a set time period. The default time is 30 seconds, which is usually long enough for the RPi to boot and for the user's program to take control of the GPIO and set them to the appropriate states. This works well, if your RPi will always be power cycled on boot / reboot. The start up time can be changed:
 
@@ -30,7 +30,7 @@ This deactivates all relays (and ignores the GPIO pin states from RPi) for a set
 
 To select handshake mode, select H5 from the menu
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-st-hs.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-st-hs.jpg)
 
 Handshake mode allows ultimate control over the activation of the relays. This requires one GPIO to send a specific pulse train to the attached relay boards. If you have multiple boards please note that only one GPIO turns on/off all attached PiOT relays boards, as the signal is shared between them. 
 
