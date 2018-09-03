@@ -1,6 +1,6 @@
 # The PiOT Relay Board
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/DSC_0450.jpg)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/DSC_0450.jpg)
 
 Anyone who’s attempted to use a relay with a Raspberry Pi, or other microcontroller, will know that it’s not the easiest of tasks. It usually involves the integration of relay, diode, transistor and/or pull-up, pull-down resistors and fiddly jumpers. There’s also a number of issues centered around boot-chatter which can lead to unexpected behaviour. Cheap relays and relay boards can also be unreliable, varied in their specifications, and unpredictable in their typical current draw. When you’re using 230V mains, you really want to be sure that you can depend on the product you’re using, and it isn’t always that easy. Ultimately, relays and the Raspberry Pi has been a bit of a headache. Until now!
 
