@@ -18,7 +18,7 @@ Each relay has three connection points. The relay is designed to connect, and sw
 
 Each relay is electrically disconnected from the next, so you can wire in multiple discreet circuits into to a single PiOT relay board.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block2.jpg)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-board-terminal-block2.jpg)
 
 **NO - Normally Open**  
 In a normally open circuit, there is no contact between NO & COM. Therefore the circuit you are switching will be "Open", and the connected circuit will be turned off. When you trigger, the relay will connect the NO and COM points, closing the circuit and turning it on.
@@ -38,19 +38,19 @@ Again - this example uses mains voltage. Because of this, we need to take a numb
 
 So, this is a typical desktop lamp! It's connected to the power supply via the mains, and it's on/off switching is achieved using the rocker switch. We're going to remove that switch and replace it with a Raspberry Pi and PiOT Relay Board, turning our regular desktop lamp into a super-cyborg ultimate lamp!
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-1.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/relay-lamp-1.JPG)
 
 Ensuring that the lamp isn't plugged in, I've trimmed out the rocker switch and spliced the wires. It's a simple circuit, two wires (positive - brown, and negative - blue).
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/relay-lamp-3.JPG)
 
 We want our circuit to be "Normally Open", e.g. we want the lamp to be turned off, until we switch it on with our Raspberry Pi. We therefore need to create a break in our circuit, and we'll use or relay to connect the two broken points. I've therefore reconnected the negative line, re-soldered and wrapped it. We'll switch across the break in the positive line.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-5.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-5.JPG)
 
 Tidying up ready to insert into the Relay Board
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-6.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-6.JPG)
 
 Wiring into the relay is simple, we need to connect the circuit across the NO & COM pins. **However, before we wire in our circuit, we need to configure the relay.**
 
@@ -58,19 +58,19 @@ I'm going to set the board to [handshake mode](https://github.com/modmypi/PiOT-R
 
 I'm then going to [assign a relay to a GPIO pin](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#assign-gpio-to-relay-pin-select). As I'm only using one relay, I'm going to turn the remaining four relays off by setting them to NC. Use the on board tactile buttons to cycle through until NC is displayed. Next, I'm going to assign my Relay 1 to GPIO pin 3, by cycling that relays button through to "3".
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-2.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-2.JPG)
 
 Before wiring, we need to test that the relay is firing correctly. Using the [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python), we first need to use the "Connect/Disconnect" button to send the handshake signal and connect the PiOT Relay Board to the Pi. Next, try toggling your Relay with your chosen GPIO pin, in this case I've selected GPIO03:
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-8.jpg)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-8.jpg)
 
 You can check that the relay has toggled by the [relay switch signal](https://github.com/modmypi/PiOT-Relay-Board/wiki/Basics#relay-switching) on the display.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-3.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-3.JPG)
 
 As I'm happy that the PiOT Relay Board is functioning correctly, I'm going to **turn everything off** and wire in my circuit to the relay. We want the circuit to be open (lamp off), so I've connected the break across the NO and COM pins.
 
-![](https://www.modmypi.com/image/data/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.JPG)
+![](https://www.modmypi.com/image/catalog/rpi-products/breakout-boards/modmypi/relay/piot-relay-wiring-7.JPG)
 
 Now the lid can go onto the PiOT Relay board case to ensure that there are no "bare" live wires, and we can turn our Raspberry Pi on. Once it's switched on, we can load up our [example code](https://github.com/modmypi/PiOT-Relay-Board/wiki/Example-Python).
 
