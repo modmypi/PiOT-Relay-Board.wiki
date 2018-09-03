@@ -8,11 +8,11 @@ You can change these defaults using the menu, as outlined below.
 
 To access the menu, press and hold the two outer pin select button simultaneously
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-enter-menu.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-enter-menu.jpg)
 
 This will enter the menu, which will first display "Io".
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-1.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-1.jpg)
 
 The set up menu has three options:
 
@@ -26,6 +26,6 @@ Once the display shows the item you wish to configure, wait a few seconds. The m
 
 To edit that option you can cycle through by pressing either of the middle two buttons.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-option-change.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-option-change.jpg)
 
 Once you're happy with your selection, hold the right button until the screen returns to monitor mode.
