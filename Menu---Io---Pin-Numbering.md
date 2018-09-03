@@ -7,21 +7,21 @@ There are a couple of ways to number the pins of the GPIO header on the RPi, and
 
 See [here](http://www.savagehomeautomation.com/piot-relay#pin_numbering_scheme) for more information, or checkout the Pin Diagram below for clarification.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/piot-relay-board-pinout.png)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/piot-relay-board-pinout.png)
 
 To change how the numbers appear on the PiOT relay board you need to access the IO menu. To access the menu, follow the [[Menu - Access|Menu - Access]] guide.
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-io.jpg)
 
 For example we can change this to GPIO (gP) mode as shown below:
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-gp.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-io-gp.jpg)
 
 In this mode you can assign the GPIO number to the relay directly, without having to work out which header pin it is. 
 
 Alternatively you can set this to pin numbering:
 
-![](http://www.modmypi.com/image/data/git/piot/relay/relay-menu-io-pn.jpg)
+![](http://www.modmypi.com/image/catalog/git/piot/relay/relay-menu-io-pn.jpg)
 
 To assign the relay from the pin number of the header.
 
